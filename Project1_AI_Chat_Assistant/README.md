@@ -1,22 +1,31 @@
 # AI Chat Assistant
 
-A Python-based AI Chat Assistant built using Google Gemini API.
+A Python-based AI Chat Assistant built using Gemini API integration.
 
 ## Features
 
-* Conversational chatbot
+* Conversational AI chatbot
 * Environment variable management using dotenv
 * Virtual environment setup
-* Gemini API integration
 * Command-line interface
+* API integration
 
 ## Tech Stack
 
 * Python
-* Google Gemini API
+* Gemini API
 * python-dotenv
 
-## Setup
+## Project Structure
+
+AI-Chat-Assistant/
+├── app.py
+├── README.md
+├── requirements.txt
+├── .gitignore
+└── .env
+
+## Installation
 
 ```bash
 pip install -r requirements.txt
@@ -25,11 +34,12 @@ python app.py
 
 ## Learning Outcomes
 
-* API integration
-* Environment variable management
-* Python virtual environments
-* Error handling
-* Git and GitHub workflow
+* API Integration
+* Environment Variables
+* Virtual Environments
+* Python Development
+* Git & GitHub
 
-```
-```
+## Author
+
+Gowni Ushasree
